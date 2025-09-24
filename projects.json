@@ -1,0 +1,46 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "title": "E-Commerce Platform",
+      "description": "Plataforma de comercio electrónico completa construida con React y Node.js, incluyendo sistema de pagos y gestión de inventario.",
+      "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "technologies": ["React", "Node.js", "MongoDB", "Stripe"],
+      "github": "https://github.com/usuario/ecommerce-platform",
+      "demo": "https://ecommerce-demo.netlify.app",
+      "featured": true,
+      "category": "Full-Stack",
+      "date": "2024-03-15"
+    },
+    {
+      "id": 2,
+      "title": "Social Media API",
+      "description": "API RESTful para una red social con autenticación JWT, sistema de follows, posts, comentarios y mensajería en tiempo real.",
+      "image": "https://images.unsplash.com/photo-1611605698335-8b1569810432?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "technologies": ["Python", "Django", "PostgreSQL", "Redis"],
+      "github": "https://github.com/usuario/social-media-api",
+      "demo": "https://social-api-demo.netlify.app",
+      "featured": true,
+      "category": "Backend",
+      "date": "2024-02-28"
+    },
+    {
+      "id": 3,
+      "title": "Task Management App",
+      "description": "Aplicación web para gestión de tareas con funcionalidades de drag & drop, colaboración en tiempo real y notificaciones push.",
+      "image": "https://images.unsplash.com/photo-1611224923853-80b023f02d71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "technologies": ["Vue.js", "Firebase", "Vuetify", "PWA"],
+      "github": "https://github.com/usuario/task-manager",
+      "demo": "https://taskmanager-vue.netlify.app",
+      "featured": true,
+      "category": "Frontend",
+      "date": "2024-01-20"
+    }
+  ],
+  "metadata": {
+    "total": 3,
+    "lastUpdated": "2024-09-24",
+    "categories": ["Frontend", "Backend", "Full-Stack"],
+    "technologies": ["React", "Vue.js", "Python", "Node.js", "MongoDB", "PostgreSQL"]
+  }
+}
